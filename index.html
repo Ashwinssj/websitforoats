@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Protein Oats — Fuel Your Routine</title>
+    <meta
+      name="description"
+      content="Protein Oats: high-protein, high-fiber oats ready in 2 minutes for busy, health-focused lifestyles."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="grain-bg" aria-hidden="true"></div>
+
+    <header class="nav">
+      <a class="brand" href="#home">Protein Oats</a>
+      <nav>
+        <a href="products.html">Products</a>
+        <a href="subscription.html">Subscription</a>
+        <a href="about.html">About</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="text-link" href="track-order.html">Track Order</a>
+        <a class="btn btn-gold" href="login.html">Login</a>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero reveal">
+        <div class="hero-copy">
+          <p class="eyebrow">Healthy • Premium • Fast</p>
+          <h1>Fuel Your Routine</h1>
+          <p>
+            High Protein • Ready in 2 Minutes • No Junk. Build better mornings with a
+            complete bowl that fits your fitness lifestyle.
+          </p>
+          <div class="hero-cta">
+            <button class="btn btn-green">Buy Now</button>
+            <button class="btn btn-outline">Start Subscription</button>
+          </div>
+          <div class="tagline-chips">
+            <span>Eat Smart. Start Strong.</span>
+            <span>High Protein. No Excuses.</span>
+            <span>Power Your Day Naturally</span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="oats-rain" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <div class="bowl-wrap">
+            <div class="growth-arrow">↗</div>
+            <div class="bowl"></div>
+          </div>
+          <div class="protein-counter card">
+            <p>Protein per serving</p>
+            <div><span id="proteinValue">0</span>g</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal problem">
+        <h2>Modern Life Is Busy. Nutrition Is Missing.</h2>
+        <div class="grid three">
+          <article class="card icon-card">
+            <h3>⏰ No Time</h3>
+            <p>People skip breakfast to rush to work, college, or the gym.</p>
+          </article>
+          <article class="card icon-card">
+            <h3>🍔 Junk Choices</h3>
+            <p>Fast options are often low-quality calories and low satiety.</p>
+          </article>
+          <article class="card icon-card">
+            <h3>🔋 Low Energy</h3>
+            <p>Low protein mornings lead to cravings and energy crashes.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section reveal solution" id="about">
+        <h2>One Bowl. Complete Nutrition.</h2>
+        <div class="grid three">
+          <article class="card"><h3>20g High Protein</h3><p>Supports muscle and satiety.</p></article>
+          <article class="card"><h3>2 Minute Prep</h3><p>Instant nutrition for busy schedules.</p></article>
+          <article class="card"><h3>High Fiber</h3><p>Gut-friendly and naturally filling.</p></article>
+          <article class="card"><h3>Weight Management</h3><p>Clean calories with better portion control.</p></article>
+          <article class="card"><h3>Steady Energy</h3><p>Balanced carbs + protein for active days.</p></article>
+          <article class="card"><h3>No Junk</h3><p>Built for disciplined, health-first routines.</p></article>
+        </div>
+      </section>
+
+      <section class="section reveal" id="products">
+        <h2>Choose Your Flavour</h2>
+        <div class="grid three flavours">
+          <article class="card flavour">
+            <h3>Chocolate</h3>
+            <p>20g protein • 330 kcal</p>
+            <button class="btn btn-green">Buy</button>
+          </article>
+          <article class="card flavour">
+            <h3>Fruits</h3>
+            <p>18g protein • 300 kcal</p>
+            <button class="btn btn-green">Buy</button>
+          </article>
+          <article class="card flavour">
+            <h3>Masala</h3>
+            <p>17g protein • 290 kcal</p>
+            <button class="btn btn-green">Buy</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="section reveal how-it-works">
+        <h2>How It Works</h2>
+        <div class="steps">
+          <div class="step active"><span>1</span>Add hot water or milk</div>
+          <div class="step"><span>2</span>Wait 2 minutes</div>
+          <div class="step"><span>3</span>Stir and enjoy</div>
+          <div class="step"><span>4</span>Start your day strong</div>
+        </div>
+        <div class="timer card">
+          <p>2 Minute Ready Timer</p>
+          <strong id="timer">02:00</strong>
+          <button id="startTimer" class="btn btn-outline">Start</button>
+        </div>
+      </section>
+
+      <section class="section reveal users">
+        <h2>Made For Busy People Who Want To Stay Healthy</h2>
+        <div class="grid five">
+          <div class="card user">Gym Athletes</div>
+          <div class="card user">Students</div>
+          <div class="card user">Office Professionals</div>
+          <div class="card user">Runners</div>
+          <div class="card user">Busy Parents</div>
+        </div>
+      </section>
+
+      <section class="section reveal routine">
+        <h2>Routine Timeline</h2>
+        <div class="timeline">
+          <span>Morning</span><span>Gym</span><span>Work</span><span>Night</span>
+          <div class="timeline-progress"></div>
+        </div>
+      </section>
+
+      <section class="section reveal before-after">
+        <h2>Before / After Energy</h2>
+        <div class="energy-wrap">
+          <div class="card energy low">Before: Tired & Hungry</div>
+          <div class="card energy high">After: Focused & Energized</div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="subscription">
+        <h2>Subscription Plans</h2>
+        <div class="grid four plans">
+          <article class="card"><h3>Starter Pack</h3><p>7 servings/week</p><button class="btn btn-outline">Select</button></article>
+          <article class="card"><h3>Monthly Pack</h3><p>30 servings/month</p><button class="btn btn-outline">Select</button></article>
+          <article class="card"><h3>Gym Pack</h3><p>45 servings + shaker</p><button class="btn btn-outline">Select</button></article>
+          <article class="card"><h3>Family Pack</h3><p>60 servings/month</p><button class="btn btn-outline">Select</button></article>
+        </div>
+        <div class="box-open" aria-hidden="true">
+          <div class="lid"></div>
+          <div class="box"></div>
+        </div>
+      </section>
+
+      <section class="section reveal">
+        <h2>Real Customer Reviews</h2>
+        <div class="grid four">
+          <article class="card"><p>“Perfect post-workout breakfast.”</p><strong>— Gym User</strong></article>
+          <article class="card"><p>“I stopped skipping breakfast before classes.”</p><strong>— Student</strong></article>
+          <article class="card"><p>“Fast, filling, and easy for office mornings.”</p><strong>— Working Professional</strong></article>
+          <article class="card"><p>“Helped me stay consistent with fat-loss goals.”</p><strong>— Weight Loss User</strong></article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="contact">
+      <div>
+        <h3>Protein Oats</h3>
+        <p>Not Just Oats. A Better Routine.</p>
+      </div>
+      <div class="footer-links">
+        <a href="about.html">About Brand</a>
+        <a href="products.html">Products</a>
+        <a href="subscription.html">Subscription</a>
+        <a href="blog.html">Blog</a>
+        <a href="track-order.html" id="track">Track Order</a>
+      </div>
+      <div class="footer-links">
+        <a href="#">Instagram</a>
+        <a href="#">Amazon</a>
+        <a href="#">Privacy Policy</a>
+        <label>Email Signup <input type="email" placeholder="you@example.com" /></label>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
